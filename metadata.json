@@ -1,0 +1,6 @@
+{
+  "name": "Meyx",
+  "description": "Minimalist, editorial-grade music player inspired by Apple Music and Spotify.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
